@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>GhostBrain Updates</title>
+    <link>https://github.com/VeerendraG28/ghostbrain-releases</link>
+    <description>Automatic update feed for GhostBrain.</description>
+    <language>en</language>
+  </channel>
+</rss>
